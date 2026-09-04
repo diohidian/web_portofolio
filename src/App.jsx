@@ -223,24 +223,36 @@ export default function App() {
                 </a>
               </ul>
             </div>
-
-            {/* untuk stock XD */}
-            {/* <div className="experience-item">
+          
+            <div className="experience-item">
               <h3>
-                Machine Learning Engineer <span className="highlight">@ Startup Inc</span>
+                Web Company Profile{" "}
+                <span className="highlight">
+                  @ Rumah Makan Alamanda
+                </span>
               </h3>
-              <p className="period">Jun 2021 - Dec 2022</p>
+              <p className="period">May 2026 - Jun 2026</p>
               <ul>
                 <li>
-                  Developed NLP models for sentiment analysis achieving 94%
-                  accuracy
+                  Developed a restaurant ordering web application with Next.js.
                 </li>
-                <li>Optimized data pipeline reducing processing time by 60%</li>
                 <li>
-                  Mentored junior developers on machine learning best practices
+                  implemented global state management using React Context.
                 </li>
+                <li>
+                  Created unit tests with Jest to ensure core feature reliability.
+                </li>
+                <li>
+                  Built responsive and reusable React components.
+                </li>
+                <a
+                  href="https://alamanda-company.vercel.app/"
+                  className="btn btn-primary"
+                >
+                  View Project
+                </a>
               </ul>
-            </div> */}
+            </div>
           </div>
         </section>
 
