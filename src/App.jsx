@@ -179,10 +179,18 @@ export default function App() {
                 <li>accessing a button with jQuery</li>
                 <li>utilizing PostgreSQL as the database system</li>
                 <a
-                  href="https://github.com/diohidian/BudgetTracker"
+                  href="https://budgettracker-production-d6a6.up.railway.app/"
                   className="btn btn-primary"
                 >
                   View Project
+                </a>
+
+                <a
+                  style={{ marginLeft: "20px" }}
+                  href="https://github.com/diohidian/BudgetTracker"
+                  className="btn btn-primary"
+                >
+                  View Github
                 </a>
               </ul>
             </div>
@@ -219,7 +227,7 @@ export default function App() {
                   href="https://github.com/diohidian/clustering_classification"
                   className="btn btn-primary"
                 >
-                  View Project
+                  View Github
                 </a>
               </ul>
             </div>
@@ -246,11 +254,20 @@ export default function App() {
                   Built responsive and reusable React components.
                 </li>
                 <a
-                  href="https://alamanda-company.vercel.app/"
+                  href="https://alamanda.store/"
                   className="btn btn-primary"
                 >
                   View Project
                 </a>
+
+                <a
+                  style={{ marginLeft: "20px" }}
+                  href="https://github.com/diohidian/alamanda-order-app"
+                  className="btn btn-primary"
+                >
+                  View Github
+                </a>
+                
               </ul>
             </div>
           </div>
