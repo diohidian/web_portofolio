@@ -179,7 +179,7 @@ export default function App() {
                 <li>accessing a button with jQuery</li>
                 <li>utilizing PostgreSQL as the database system</li>
                 <a
-                  href="https://budgettracker-production-d6a6.up.railway.app/"
+                  href="https://budgettracker-development.up.railway.app/"
                   className="btn btn-primary"
                 >
                   View Project
@@ -270,6 +270,46 @@ export default function App() {
                 
               </ul>
             </div>
+
+            <div className="experience-item">
+              <h3>
+                Full Stack Web Developer{" "}
+                <span className="highlight">
+                  @ Management Product App
+                </span>
+              </h3>
+              <p className="period">Nov 2026 - Des 2026</p>
+              <ul>
+                <li>
+                  Developed a management web application with Laravel.
+                </li>
+                <li>
+                  Using Blade as a templating engine for dynamic content rendering.
+                </li>
+                <li>
+                  Created Upload Image feature for product management.
+                </li>
+                <li>
+                 Implemented relational database management with MySQL for efficient data storage and retrieval.
+                </li>
+                <a
+                  href="https://manageapplaravel-production.up.railway.app/"
+                  className="btn btn-primary"
+                >
+                  View Project
+                </a>
+
+                <a
+                  style={{ marginLeft: "20px" }}
+                  href="https://github.com/diohidian/manageapp_laravel"
+                  className="btn btn-primary"
+                >
+                  View Github
+                </a>
+                
+              </ul>
+            </div>
+
           </div>
         </section>
 
